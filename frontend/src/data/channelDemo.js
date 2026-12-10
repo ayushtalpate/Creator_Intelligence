@@ -1,0 +1,107 @@
+export const DEMO_USER = {
+  id: 'usr_alex_01',
+  name: 'Alex Morgan',
+  email: 'alex@codewithalex.dev',
+  role: 'Creator Pro',
+  niche: 'Programming & Technology',
+  avatarInitials: 'AM',
+  timezone: 'America/Los_Angeles',
+  joinedAt: '2024-03-14T10:00:00Z',
+};
+
+export const DEMO_CHANNELS = [
+  {
+    id: 'ch_codewithalex',
+    name: 'CodeWithAlex',
+    handle: '@CodeWithAlex',
+    platform: 'YouTube',
+    niche: 'Programming & Technology',
+    subscribers: 148400,
+    totalViews: 6420800,
+    videoCount: 164,
+    status: 'connected',
+    oauthStatus: 'authorized',
+    oauthScope: 'youtube.readonly, yt-analytics.readonly',
+    googleAccountEmail: 'alex@codewithalex.dev',
+    lastSyncedAt: '2026-12-04T11:15:00Z',
+    avatarBg: 'from-violet-600 to-indigo-600',
+    initials: 'CA',
+    primary: true,
+  },
+  {
+    id: 'ch_alexshorts',
+    name: 'CodeWithAlex Clips',
+    handle: '@CodeWithAlexClips',
+    platform: 'YouTube',
+    niche: 'Developer Shorts & Tips',
+    subscribers: 32900,
+    totalViews: 1940200,
+    videoCount: 89,
+    status: 'connected',
+    oauthStatus: 'authorized',
+    oauthScope: 'youtube.readonly, yt-analytics.readonly',
+    googleAccountEmail: 'alex@codewithalex.dev',
+    lastSyncedAt: '2026-12-04T09:40:00Z',
+    avatarBg: 'from-indigo-500 to-cyan-500',
+    initials: 'AC',
+    primary: false,
+  },
+];
+
+export const DEMO_RECENT_ACTIVITY = [
+  {
+    id: 'act_1',
+    type: 'milestone',
+    title: 'Spring Boot Microservices video crossed 120K views',
+    description: 'Engagement rate holding at 7.4%, 1.8x channel baseline.',
+    timestamp: '2026-12-04T10:30:00Z',
+  },
+  {
+    id: 'act_2',
+    type: 'sync',
+    title: 'YouTube Analytics & Comment Sentiment synced',
+    description: 'Ingested 1,240 new comments and 30-day retention metrics.',
+    timestamp: '2026-12-04T11:15:00Z',
+  },
+  {
+    id: 'act_3',
+    type: 'ai',
+    title: '3 new high-relevance topic recommendations generated',
+    description: 'Driven by rising audience questions on Spring AI & Docker Compose.',
+    timestamp: '2026-12-03T18:20:00Z',
+  },
+  {
+    id: 'act_4',
+    type: 'upload',
+    title: 'Published: "System Design for Java Developers in 2026"',
+    description: 'First 48h CTR is 8.2% with 412 comments.',
+    timestamp: '2026-12-01T16:00:00Z',
+  },
+];
+
+export const DEMO_NOTIFICATIONS = [
+  {
+    id: 'notif_1',
+    title: 'New AI Recommendation Ready',
+    message: '"Building AI Agents with Spring Boot & FastAPI" scored 94/100 relevance.',
+    time: '25m ago',
+    unread: true,
+    route: '/recommendations',
+  },
+  {
+    id: 'notif_2',
+    title: 'Audience Question Surge',
+    message: '38 comments this week asked about JWT refresh tokens in React 19.',
+    time: '3h ago',
+    unread: true,
+    route: '/audience',
+  },
+  {
+    id: 'notif_3',
+    title: 'Weekly Channel Report Compiled',
+    message: 'Your Nov 27 – Dec 4 performance digest is ready to review.',
+    time: '1d ago',
+    unread: false,
+    route: '/reports',
+  },
+];

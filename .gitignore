@@ -1,0 +1,14 @@
+# Python virtual environments & cache
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node & Frontend build folders
+node_modules/
+dist/
+
+# Environment variables (keeps API keys/secrets safe)
+.env
+*.env.local
